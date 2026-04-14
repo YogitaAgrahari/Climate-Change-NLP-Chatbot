@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Climate Change Chatbot</title>
+
+<style>
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.chatbox{
+width:500px;
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+}
+
+#messages{
+height:300px;
+overflow:auto;
+margin-bottom:10px;
+}
+
+input{
+width:80%;
+padding:10px;
+}
+
+button{
+padding:10px;
+background:#38bdf8;
+border:none;
+cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="chatbox">
+
+<h2>🌍 Climate Change Chatbot</h2>
+
+<div id="messages"></div>
+
+<input id="question" placeholder="Ask about climate change">
+<button onclick="ask()">Send</button>
+
+</div>
+
+<script>
+
+async function ask(){
+
+let q=document.getElementById("question").value
+
+let res=await fetch("http://127.0.0.1:5000/ask",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify({question:q})
+})
+
+let data=await res.json()
+
+let messages=document.getElementById("messages")
+
+messages.innerHTML += "<p><b>You:</b> "+q+"</p>"
+messages.innerHTML += "<p><b>Bot:</b> "+data.answer+"</p>"
+
+document.getElementById("question").value=""
+}
+
+</script>
+
+</body>
+</html>

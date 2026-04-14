@@ -1,0 +1,104 @@
+[
+    {
+        "source": "Wikipedia",
+        "topic": "Climate Change",
+        "original_sentence": "Climate change has an increasingly large impact on the environment.",
+        "processed_text": "climate change increasingly large impact environment"
+    },
+    {
+        "source": "Wikipedia",
+        "topic": "Climate Change",
+        "original_sentence": "Deserts are expanding, while heat waves and wildfires are becoming more common.",
+        "processed_text": "desert expanding heat wave wildfire becoming common"
+    },
+    {
+        "source": "Wikipedia",
+        "topic": "Climate Change",
+        "original_sentence": "Amplified warming in the Arctic has contributed to thawing permafrost, retreat of glaciers and sea ice decline.",
+        "processed_text": "amplified warming arctic contributed thawing permafrost retreat glacier sea ice decline"
+    },
+    {
+        "source": "Wikipedia",
+        "topic": "Climate Change",
+        "original_sentence": "Higher temperatures are also causing more intense storms, droughts, and other weather extremes.",
+        "processed_text": "higher temperature also causing intense storm drought weather extreme"
+    },
+    {
+        "source": "Wikipedia",
+        "topic": "Climate Change",
+        "original_sentence": "Rapid environmental change in mountains, coral reefs, and the Arctic is forcing many species to relocate or become extinct.",
+        "processed_text": "rapid environmental change mountain coral reef arctic forcing many specie relocate become extinct"
+    },
+    {
+        "source": "Wikipedia",
+        "topic": "Climate Change",
+        "original_sentence": "Even if efforts to minimize future warming are successful, some effects will continue for centuries.",
+        "processed_text": "even effort minimize future warming successful effect continue century"
+    },
+    {
+        "source": "Wikipedia",
+        "topic": "Climate Change",
+        "original_sentence": "These include ocean heating, ocean acidification and sea level rise.",
+        "processed_text": "include ocean heating ocean acidification sea level rise"
+    },
+    {
+        "source": "Blog",
+        "topic": "Climate Change",
+        "original_sentence": "Climate is sometimes mistaken for weather.",
+        "processed_text": "climate sometimes mistaken weather"
+    },
+    {
+        "source": "Blog",
+        "topic": "Climate Change",
+        "original_sentence": "But climate is different from weather because it is measured over a long period of time, whereas weather can change from day to day, or from year to year.",
+        "processed_text": "climate different weather measured long period time whereas weather change day day year year"
+    },
+    {
+        "source": "Blog",
+        "topic": "Climate Change",
+        "original_sentence": "The climate of an area includes seasonal temperature and rainfall averages, and wind patterns.",
+        "processed_text": "climate area includes seasonal temperature rainfall average wind pattern"
+    },
+    {
+        "source": "Blog",
+        "topic": "Climate Change",
+        "original_sentence": "Different places have different climates.",
+        "processed_text": "different place different climate"
+    },
+    {
+        "source": "Blog",
+        "topic": "Climate Change",
+        "original_sentence": "A desert, for example, is referred to as an arid climate because little water falls, as rain or snow, during the year.",
+        "processed_text": "desert example referred arid climate little water fall rain snow year"
+    },
+    {
+        "source": "Blog",
+        "topic": "Climate Change",
+        "original_sentence": "Other types of climate include tropical climates, which are hot and humid, and temperate climates, which have warm summers and cooler winters.",
+        "processed_text": "type climate include tropical climate hot humid temperate climate warm summer cooler winter"
+    },
+    {
+        "source": "PDF",
+        "topic": "Climate Change",
+        "original_sentence": "Climate is changing.",
+        "processed_text": "climate changing"
+    },
+    {
+        "source": "PDF",
+        "topic": "Climate Change",
+        "original_sentence": "Earth\u2019s average surface temperature in 2022 was tied for the fifth warmest on record, with the nine most recent years being the warmest since modern record keeping began.",
+        "processed_text": "earth average surface temperature tied fifth warmest record nine recent year warmest since modern record keeping began"
+    },
+    {
+        "source": "PDF",
+        "topic": "Climate Change",
+        "original_sentence": "Along with increases in temperature, there are other changes in the Earth system, including declines in Arctic sea ice, increases in sea level, and increases in extreme events.",
+        "processed_text": "along increase temperature change earth system including decline arctic sea ice increase sea level increase extreme event"
+    },
+    {
+        "source": "PDF",
+        "topic": "Climate Change",
+        "original_sentence": "For example, the number of record high temperature events in the United States has been increasing since 1950; and the U.S. has also witnessed increasing numbers of intense rainfall events.",
+        "processed_text": "example number record high temperature event united state increasing since also witnessed increasing number intense rainfall event"
+    }
+]
